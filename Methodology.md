@@ -4,6 +4,7 @@
 > *  Image dimension 1147x769x4 (columns x row x bands)
 
 **2. kNN Parameters**
+> * K = 5
 > * Class categories: Vegetation, Water, Soil, Urban
 > * Sample data: 100 sample data each categories (total 400 data)
 
